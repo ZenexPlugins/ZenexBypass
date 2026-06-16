@@ -1,0 +1,6 @@
+com/zenex/bypass/ZenexBypass.class
+com/zenex/bypass/command/ProxyCommand.class
+com/zenex/bypass/manager/ProxyManager.class
+com/zenex/bypass/network/ConnectionManager.class
+com/zenex/bypass/utils/MessageManager.class
+com/zenex/bypass/command/BypassCommand.class

@@ -1,0 +1,24 @@
+name: ZenexBypass
+version: 1.0.0
+api-version: 1.21
+main: com.zenex.bypass.ZenexBypass
+author: ZenexPlugins
+description: 🔓 Обход географических ограничений
+
+commands:
+  bypass:
+    description: Управление обходом ограничений
+    usage: /bypass <connect|status|reload>
+    aliases: [bp]
+  
+  proxy:
+    description: Управление прокси сервером
+    usage: /proxy <start|stop|status>
+    permission: zenexbypass.admin
+    aliases: [px]
+
+permissions:
+  zenexbypass.admin:
+    default: op
+  zenexbypass.use:
+    default: true

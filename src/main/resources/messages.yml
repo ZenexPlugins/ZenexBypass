@@ -1,0 +1,32 @@
+# =====================================================
+# ZenexBypass - Сообщения
+# =====================================================
+
+messages:
+  no-permission: "&c❌ У вас нет прав!"
+  
+  # === ПРОКСИ ===
+  proxy-start: "&a✅ Прокси сервер запущен на порту {port}"
+  proxy-stop: "&c❌ Прокси сервер остановлен"
+  proxy-running: "&a✅ Прокси сервер запущен!"
+  proxy-stopped: "&c❌ Прокси сервер остановлен"
+  proxy-error: "&c❌ Ошибка запуска прокси: {error}"
+  
+  # === ПОДКЛЮЧЕНИЕ ===
+  connecting: "&e⏳ Подключение к серверу {host}..."
+  connected: "&a✅ Подключено к {host}!"
+  connection-failed: "&c❌ Не удалось подключиться: {error}"
+  connection-blocked: "&c❌ Ваш IP заблокирован!"
+  connection-timeout: "&c❌ Таймаут подключения!"
+  
+  # === СТАТУС ===
+  status-title: "&6=== Статус ZenexBypass ==="
+  status-mode: "&7Режим: &e{mode}"
+  status-ip: "&7Ваш IP: &e{ip}"
+  status-country: "&7Страна: &e{country}"
+  status-proxy: "&7Прокси: &e{proxy}"
+  status-connected: "&7Подключено: &e{connected}"
+  
+  # === КОМАНДЫ ===
+  reload: "&a✅ Конфигурация перезагружена!"
+  usage: "&c/bypass <connect|status|reload>"
